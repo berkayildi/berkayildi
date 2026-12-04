@@ -3,10 +3,12 @@
 📍 **London** | ⚙️ **LLM Ops Engineer @ Quantios** | 🚀 **Founder @ [TensorSphere](https://tensorsphere.com)**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 ![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![Bicep](https://img.shields.io/badge/-Bicep-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
 
@@ -22,6 +24,9 @@ I build secure cloud infrastructure and AI tooling, with a research focus on Tru
 
 - ☁️ **[rag-on-azure](https://github.com/berkayildi/rag-on-azure)** — Production-shaped RAG application on Microsoft Azure. Bicep IaC + FastAPI + LangGraph over UK regulatory corpus (FCA Handbook + HMRC). Multi-tenant via JWT-driven OData filters, OIDC-federated CI, mcp-llm-eval gate runs on every push to main, p95 retrieval 8.3ms, citation faithfulness 0.99. Live results render on [LLMShot](https://llmshot.vercel.app/retrieval).
   <br>[![GitHub](https://img.shields.io/github/v/release/berkayildi/rag-on-azure)](https://github.com/berkayildi/rag-on-azure/releases)
+
+- ☸️ **[infer-kit](https://github.com/berkayildi/infer-kit)** — Reference platform that serves a PyTorch forged ID detection model on a local Kubernetes cluster. FastAPI and Ray Serve on KubeRay, HPA, Prometheus and Grafana, Terraform, one `make up`. Each PR runs a k6 A/B performance gate on one runner. 21.4 req/s on 3 pods with 0 errors; a C++ custom op is 3.9x faster than torchvision.
+  <br>[![Benchmarks](https://img.shields.io/badge/benchmarks-GitHub_Pages-2ea44f)](https://berkayildi.github.io/infer-kit/) [![CI](https://github.com/berkayildi/infer-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/berkayildi/infer-kit/actions/workflows/ci.yml)
 
 - 📊 **[LLMShot](https://github.com/berkayildi/llmshot)** — Multi-domain LLM benchmark dashboard. Real-time inference, text generation, and retrieval/RAG across 8 generation models, 4 retrievers, ~790 runs.
   <br>[![Live](https://img.shields.io/badge/live-llmshot.vercel.app-7c3aed)](https://llmshot.vercel.app) [![GitHub](https://img.shields.io/github/v/release/berkayildi/llmshot)](https://github.com/berkayildi/llmshot/releases)
