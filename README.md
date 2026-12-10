@@ -16,13 +16,13 @@ I build secure cloud infrastructure and AI tooling, with a research focus on Tru
 
 ## Open Source
 
-- 🧪 **[mcp-llm-eval](https://github.com/berkayildi/mcp-llm-eval)** — LLM evaluation engine powering CI/CD quality gates and benchmark runs. Run datasets against multiple models, score with LLM-as-judge, enforce quality thresholds. Used by [LLMShot](https://llmshot.vercel.app) for cross-provider benchmarking.
+- 🧪 **[mcp-llm-eval](https://github.com/berkayildi/mcp-llm-eval)** — LLM evaluation engine powering CI/CD quality gates and benchmark runs. Run datasets against multiple models, score with LLM-as-judge, enforce quality thresholds.
   <br>[![PyPI](https://img.shields.io/pypi/v/mcp-llm-eval)](https://pypi.org/project/mcp-llm-eval/) [![Downloads](https://img.shields.io/pypi/dm/mcp-llm-eval)](https://pypi.org/project/mcp-llm-eval/)
 
-- 🎬 **[mcp-content-pipeline](https://github.com/berkayildi/mcp-content-pipeline)** — YouTube and X feed analysis pipeline with GitHub sync and a CI eval gate. 3 tools, 122 tests.
+- 🎬 **[mcp-content-pipeline](https://github.com/berkayildi/mcp-content-pipeline)** — YouTube and X feed analysis pipeline with GitHub sync. 3 tools, 122 tests.
   <br>[![PyPI](https://img.shields.io/pypi/v/mcp-content-pipeline)](https://pypi.org/project/mcp-content-pipeline/) [![Downloads](https://img.shields.io/pypi/dm/mcp-content-pipeline)](https://pypi.org/project/mcp-content-pipeline/)
 
-- ☁️ **[rag-on-azure](https://github.com/berkayildi/rag-on-azure)** — Production-shaped RAG application on Microsoft Azure. Bicep IaC + FastAPI + LangGraph over UK regulatory corpus (FCA Handbook + HMRC). Multi-tenant via JWT-driven OData filters, OIDC-federated CI, mcp-llm-eval gate runs on every push to main, p95 retrieval 8.3ms, citation faithfulness 0.99. Live results render on [LLMShot](https://llmshot.vercel.app/retrieval).
+- ☁️ **[rag-on-azure](https://github.com/berkayildi/rag-on-azure)** — Production-shaped RAG application on Microsoft Azure. Bicep IaC + FastAPI + LangGraph over UK regulatory corpus (FCA Handbook + HMRC). Multi-tenant via JWT-driven OData filters, OIDC-federated CI, p95 retrieval 8.3ms, citation faithfulness 0.99.
   <br>[![GitHub](https://img.shields.io/github/v/release/berkayildi/rag-on-azure)](https://github.com/berkayildi/rag-on-azure/releases)
 
 - ☸️ **[infer-kit](https://github.com/berkayildi/infer-kit)** — Reference platform that serves a PyTorch forged ID detection model on a local Kubernetes cluster. FastAPI and Ray Serve on KubeRay, HPA, Prometheus and Grafana, Terraform, one `make up`. Each PR runs a k6 A/B performance gate on one runner. 21.4 req/s on 3 pods with 0 errors; a C++ custom op is 3.9x faster than torchvision.
@@ -31,22 +31,7 @@ I build secure cloud infrastructure and AI tooling, with a research focus on Tru
 - 📊 **[LLMShot](https://github.com/berkayildi/llmshot)** — Multi-domain LLM benchmark dashboard. Real-time inference, text generation, and retrieval/RAG across 8 generation models, 4 retrievers, ~790 runs.
   <br>[![Live](https://img.shields.io/badge/live-llmshot.vercel.app-7c3aed)](https://llmshot.vercel.app) [![GitHub](https://img.shields.io/github/v/release/berkayildi/llmshot)](https://github.com/berkayildi/llmshot/releases)
 
-- 📈 **[llm-benchmarks](https://github.com/berkayildi/llm-benchmarks)** — Benchmark datasets and results evaluating LLMs across providers on quality, latency, and cost. Served via GitHub Pages; rendered live in [LLMShot](https://llmshot.vercel.app).
-
-- 📰 **[daily-news](https://github.com/berkayildi/daily-news)** — YouTube video analyses and X feed digests from mcp-content-pipeline. Auto-synced.
-  <br>[![Last Commit](https://img.shields.io/github/last-commit/berkayildi/daily-news)](https://github.com/berkayildi/daily-news)
-
-## How these connect
-
-The five LLM repos form a small ecosystem:
-
-- **[mcp-llm-eval](https://github.com/berkayildi/mcp-llm-eval)** is the evaluation engine. It ships as a PyPI package with an MCP server, a CLI, and pluggable retrieval adapters (BM25 plus three embedding-based).
-- **[mcp-content-pipeline](https://github.com/berkayildi/mcp-content-pipeline)** consumes mcp-llm-eval as a CI quality gate, with its own golden dataset for video and X feed analysis.
-- **[rag-on-azure](https://github.com/berkayildi/rag-on-azure)** consumes mcp-llm-eval against a deployed Azure AI Search index, snapshotting the corpus on every CI run and gating merges to main on retrieval and faithfulness thresholds.
-- **[llm-benchmarks](https://github.com/berkayildi/llm-benchmarks)** is the data layer. Every benchmark run from any producer writes its JSON results here. Served via GitHub Pages.
-- **[LLMShot](https://github.com/berkayildi/llmshot)** is the visualization layer. It fetches the benchmark JSON and renders three domain dashboards live.
-
-One engine, multiple consumers, one public artifact. Each producer defines its own quality bar without forking the engine.
+- 📈 **[llm-benchmarks](https://github.com/berkayildi/llm-benchmarks)** — Benchmark datasets and results evaluating LLMs across providers on quality, latency, and cost. Static snapshot served via GitHub Pages.
 
 ## Industry
 
