@@ -33,6 +33,8 @@ I build secure cloud infrastructure and AI tooling, with a research focus on Tru
 - ⚡ **[tiny-kernels](https://github.com/berkayildi/tiny-kernels)** — GPU kernels for transformer ops in Triton and CUDA: softmax, LayerNorm, tiled matmul with tensor cores, and flash-attention forward. Each kernel is tested against PyTorch, benchmarked and profiled with Nsight Compute on a T4. Triton LayerNorm is up to 1.87x faster than PyTorch, and an MLIR pass fuses matmul and ReLU.
   <br>[![CI](https://github.com/berkayildi/tiny-kernels/actions/workflows/ci.yml/badge.svg)](https://github.com/berkayildi/tiny-kernels/actions/workflows/ci.yml)
 
+- 🧠 **[tiny-train](https://github.com/berkayildi/tiny-train)** — GPT-2 style training on 1 and 2 H100 GPUs with DDP, FSDP2, BF16 and FP8 (torchao). Each setup is benchmarked for tokens/s, MFU and memory, and profiled with the PyTorch profiler. DDP scales at 96-97% on 2 GPUs, FSDP2 cuts memory per GPU by 30% on a 1.3B model, and FP8 is up to 1.18x faster than BF16 at 58.8% MFU.
+
 - 📊 **[LLMShot](https://github.com/berkayildi/llmshot)** — Multi-domain LLM benchmark dashboard. Real-time inference, text generation, and retrieval/RAG across 8 generation models, 4 retrievers, ~790 runs.
   <br>[![Live](https://img.shields.io/badge/live-llmshot.vercel.app-7c3aed)](https://llmshot.vercel.app) [![GitHub](https://img.shields.io/github/v/release/berkayildi/llmshot)](https://github.com/berkayildi/llmshot/releases)
 
