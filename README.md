@@ -53,6 +53,11 @@ I build GPU kernels, ML infrastructure and AI tooling, with a research focus on 
 
 ## Publications
 
+- 📄 **[Say it in Plain English: LLM-Enhanced Interpretability of XAI for Dermatological Cancer Classification](https://doi.org/10.1109/IDICAIHEI70421.2026.11820407)**
+  _2026 4th DMIHER International Conference on Artificial Intelligence in Healthcare, Education and Industry (IDICAIHEI)_
+  Based on my MSc thesis. Authors: Avishek Dangol, Lukasz Iskierka, Berkay Yildirim, Suman Kunwar, Nathan Duran
+  → [IEEE Xplore](https://ieeexplore.ieee.org/document/11820407) · [DOI: 10.1109/IDICAIHEI70421.2026.11820407](https://doi.org/10.1109/IDICAIHEI70421.2026.11820407)
+
 - 📄 **[Architecting for Autonomy: A Federated and Explainable AI Blueprint for UK Public Services](https://doi.org/10.1049/icp.2026.1123)**
   _IET Conference Proceedings, Vol. 2025, Issue 50, pp. 13–31_
   Presented at the International Conference on Trustworthy Digital Infrastructure 2025 (Alan Turing Institute / Royal Institution of Great Britain)
