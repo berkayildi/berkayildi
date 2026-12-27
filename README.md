@@ -1,6 +1,6 @@
 # Hi, I'm Berkay
 
-📍 **London** | ⚙️ **LLM Ops Engineer @ Quantios** | 🚀 **Founder @ [TensorSphere](https://tensorsphere.com)**
+**AI Engineer and Researcher | LLMOps @ Quantios | Founder @ [TensorSphere](https://tensorsphere.com)**
 
 ![CUDA](https://img.shields.io/badge/-CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
 ![Triton](https://img.shields.io/badge/-Triton-000000?style=flat)
@@ -15,7 +15,7 @@
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
-I build GPU kernels, ML infrastructure and AI tooling, with a research focus on Trustworthy Digital Infrastructure — the intersection of Sovereign AI, Explainable AI, and secure cloud architecture.
+I work on AI that people can trust in finance, healthcare and public services. I build GPU kernels, ML infrastructure and AI tooling. My research is on sovereign and explainable AI.
 
 ## Open Source
 
