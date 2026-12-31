@@ -33,9 +33,6 @@ I work on AI that people can trust in finance, healthcare and public services. I
 - ☸️ **[infer-kit](https://github.com/berkayildi/infer-kit)** — Reference platform that serves a PyTorch forged ID detection model on a local Kubernetes cluster. FastAPI and Ray Serve on KubeRay, HPA, Prometheus and Grafana, Terraform, one `make up`. Each PR runs a k6 A/B performance gate on one runner. 21.4 req/s on 3 pods with 0 errors; a C++ custom op is 3.9x faster than torchvision.
   <br>[![Benchmarks](https://img.shields.io/badge/benchmarks-GitHub_Pages-2ea44f)](https://berkayildi.github.io/infer-kit/) [![CI](https://github.com/berkayildi/infer-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/berkayildi/infer-kit/actions/workflows/ci.yml)
 
-- 🧪 **[mcp-llm-eval](https://github.com/berkayildi/mcp-llm-eval)** — LLM evaluation engine powering CI/CD quality gates and benchmark runs. Run datasets against multiple models, score with LLM-as-judge, enforce quality thresholds.
-  <br>[![PyPI](https://img.shields.io/pypi/v/mcp-llm-eval)](https://pypi.org/project/mcp-llm-eval/) [![Downloads](https://img.shields.io/pypi/dm/mcp-llm-eval)](https://pypi.org/project/mcp-llm-eval/)
-
 - 📊 **[LLMShot](https://github.com/berkayildi/llmshot)** — Multi-domain LLM benchmark dashboard. Real-time inference, text generation, and retrieval/RAG across 8 generation models, 4 retrievers, ~790 runs.
   <br>[![Live](https://img.shields.io/badge/live-llmshot.vercel.app-7c3aed)](https://llmshot.vercel.app) [![GitHub](https://img.shields.io/github/v/release/berkayildi/llmshot)](https://github.com/berkayildi/llmshot/releases)
 
